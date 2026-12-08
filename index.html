@@ -20,6 +20,7 @@ body{background:#f5f1e6;color:#22301f;font-family:'Segoe UI',Tahoma,Arial,sans-s
 .hero p{color:#dce8dc;font-size:14px;line-height:1.9;max-width:420px;margin:12px auto 0}
 .cta{padding:26px 20px 8px;text-align:center}
 .btn{display:inline-block;background:#e8762c;color:#fff;text-decoration:none;border-radius:999px;padding:15px 44px;font-weight:900;font-size:18px;box-shadow:0 8px 22px rgba(232,118,44,.35)}
+.btn.store{background:#1e6b3a;box-shadow:0 8px 22px rgba(30,107,58,.3)}
 .btn.ios{background:#9aa79a;box-shadow:none;pointer-events:none}
 .note{color:#7c8a7c;font-size:12.5px;line-height:1.8;max-width:400px;margin:14px auto 0;text-align:center;padding:0 20px}
 .meta{color:#a9bfa9;font-size:12px;margin-top:10px;text-align:center}
@@ -52,10 +53,10 @@ body{background:#f5f1e6;color:#22301f;font-family:'Segoe UI',Tahoma,Arial,sans-s
 <script>
 if(/iPhone|iPad|iPod/.test(navigator.userAgent||'')){
  var b=document.getElementById('btn');
- b.textContent='متوفر لأندرويد حالياً';
- b.className='btn ios';
- b.removeAttribute('href');
- document.getElementById('note').textContent='نسخة آيفون غير متوفرة حالياً. يمكنك تصفح المتجر من المتصفح.';
+ b.textContent='افتح متجر تعتيقة';
+ b.href='https://taatiqa.blogspot.com/';
+ b.className='btn store';
+ document.getElementById('note').innerHTML='<b>لتثبيته على آيفون مثل التطبيق:</b><br>١. افتح المتجر من الزر أعلاه في سفاري<br>٢. اضغط زر مشاركة<br>٣. اختر "إضافة إلى الشاشة الرئيسية" ثم "إضافة"<br>سيظهر بشعار تعتيقة على شاشتك.';
 }
 </script>
 </body>
